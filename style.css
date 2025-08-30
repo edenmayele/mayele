@@ -1,0 +1,302 @@
+body{
+    font-family:Arial,sans-serif ;
+    margin: 0;
+    padding: 0;
+    background: white;
+
+    
+
+}
+
+
+main{
+    padding:0;
+
+}
+
+.vip{
+    align-items: center;
+    
+    padding: 10px 10px;
+    margin-top:2em;
+
+
+}
+
+.eden{
+    background-color: rgba(183, 243, 198, 0.39);
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    border: #2e2d2d solid  1px;
+    border-radius: 10px;
+    padding: 10px 10px;
+    margin-top:7em;
+    margin-bottom: 15vh;
+
+    
+}
+
+p{
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.eden img{
+    width: 30%;
+    border-radius: 50px;
+    align-content: center;
+    justify-content: center;
+    margin-top: 2em;
+
+}
+
+a button{
+    background-color: rgb(88, 243, 41);
+    border: none;
+    border-radius: none;
+    
+}
+
+
+
+
+    
+
+
+
+main h1{
+    margin-top:2em;
+
+}
+
+
+header{
+    background-color: #110a0a;
+    color: white;
+
+    position:fixed;
+    width: 100%;
+
+    top:0 ;
+}
+a:hover{
+    background: rgb(74, 142, 206);
+    
+
+ }
+a {
+    transition: 0.5s;
+    border-radius: 6px;
+    padding: 5px;
+    text-align: center;
+    box-shadow: 1px 1px rgba(104, 51, 51, 0.1);
+
+}
+
+
+
+
+
+
+html{
+    scroll-behavior: smooth;
+
+}
+
+
+
+
+.nop{
+background-color: #1c2b13f5;
+    border-radius: 10%;
+    margin: 10%;
+    padding: 8px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5em;
+
+
+
+
+
+}
+h2{
+    text-align: center;
+    border-bottom: white solid 1px;
+}
+
+.menu-icon{
+    left: 0;
+    
+}
+
+
+
+.nop img{
+    border-radius: 100px;
+    width:50%;
+    margin:0px;
+
+
+}
+
+ul img{
+
+    align-items: center;
+    
+}
+#menu{
+    width: 100%;
+    margin: auto;
+}
+.menu-icon img{
+    font-size: 24px;
+    cursor: pointer;
+    width: 40px;
+    margin:10px;
+
+
+
+
+}
+
+nav{
+    display: none;
+    background-color: #fafafae7;
+    padding: 20px;
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    height: 100%;
+    overflow: auto;
+    transition: 0.3s;
+    box-shadow: 2px 0 5px rgba(7, 192, 238, 0.3)
+    
+
+    
+
+
+
+}
+nav a{
+
+    display: block;
+    padding: 15px ;
+    text-decoration: none;
+    text-align: right;
+    color: #110a0a;
+
+
+}
+
+
+li strong img{
+
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.liste-competences{
+    justify-content: center;
+}
+
+
+footer{
+    background-color: #0f0e0e;
+    text-align: center;
+    padding: 2px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+
+}
+
+footer img{
+    border-radius:50%;
+    align-items: center;
+    justify-content: center;
+}
+
+.miba{
+
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 10px 10px;
+    margin-top:3em;
+    margin-bottom: 15vh;
+
+     background: linear-gradient( to top,rgba(18, 4, 4, 0.603),rgba(0, 0, 0, 0.5)),url('web.jpg') ;
+    background-size: cover;
+    text-align: center;
+    top: 0;
+
+
+
+
+}
+
+.pt{
+    background-color: #444;
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin-top: 2em;
+    gap: 10px;
+    
+
+}
+
+.bro{
+
+     background-color: #39522b;
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin-top: 2em;
+
+
+
+}
+
+h1{
+    text-align: center;
+    color: rgb(230, 218, 218);
+
+
+
+    
+}
+.project-link{
+    text-decoration: none;
+    color: white;
+    border-bottom: white solid 1px ;
+    border-radius: 0px;
+
+}
+
+.olive{
+
+    justify-content: center;
+    padding: 1PX;
+    background-color: rgba(41, 192, 109, 0.37);
+    border-radius: 10PX;
+    margin:30PX;
+    margin-top:0;
+    margin-bottom: 15vh;
+    
+}
